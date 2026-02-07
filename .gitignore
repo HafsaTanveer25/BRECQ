@@ -40,4 +40,5 @@ Thumbs.db
 
 # Ignore ImageNet Pre-trained Models #
 ######################################
-*ImageNet/checkpoint/*
+*ImageNet/checkpoint/*.venv/
+.venv/
